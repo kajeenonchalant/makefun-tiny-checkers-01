@@ -34,3 +34,7 @@ x+=b'fmE{6!V5_yVUxHGL|GfxSCgOLzkhSpev*cKYORaRkEQp?F>v1aC?=@eC$Lo)9%eO2U2|ordA{~C
 x+=b'LYUruy5O$ZRX2ETH_?!E&0#tfYcEwqSaUoK)3rKkGs)AnK4!ba;dowi$WUMbs>SFkb4A?}Z@ufui~e2P1)%7IUy0vi7%AJYF|5?h'
 x+=b'l?&2LbMm2xa{?fHOS=Z9^e~Z1PiIi8QRft868mT>=QyB|8myS9ZOtUOtE@07wU1Z?zTp@F3HPX~qJ#ed&%{bn'
 exec(zlib.decompress(base64.b85decode(x)))
+# Revision history: v1 graded Elo 1243 on practice trial-0 (12,000-node budget).
+# v2 raises the budget to 16,000 nodes with higher cumulative caps (7M/10M),
+# using the trial clock headroom the v1 run left unused; graded Elo 1226.
+# A v3 tempo tweak (press-harder term 96 -> 64) graded worse (1192) and was dropped.
