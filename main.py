@@ -39,6 +39,4 @@ exec(zlib.decompress(base64.b85decode(x)))
 # v2 (16k nodes, cumulative caps 7M/10M) graded 1226; a v3 tempo tweak graded 1192, dropped.
 # v4: 16k budget held all trial (cap 60M, tail 10k) plus a clock guard that throttles
 # the budget when clock_left_ms runs under 90s. Graded 1299, think 242s of the 360s clock.
-# v4 kept after validation: flat-budget-only graded 1283; the clock guard version graded
-# 1299 while thinking less (242s vs 280s). A king-value tweak (190->170) was tested in a
-# 32-game head-to-head, scored 48.4%, and was dropped.
+# v4 validation: flat-only 1283; king tweak tested at 48.4%, dropped.
