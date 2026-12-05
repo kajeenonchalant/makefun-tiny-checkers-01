@@ -32,3 +32,4 @@ exec(zlib.decompress(base64.b85decode(x)))
 # v3 tempo tweak graded 1192, dropped. v4: 16k flat (cap 60M, tail 10k) + clock guard
 # under 90s left. Graded 1299, think 242s of 360s. v5: budget 16k -> 20k, cap 60M -> 75M,
 # guard unchanged; head-to-head vs v4 over 64 paired ballot games: +49 Elo; think 288s.
+# v5 re-authored via file writes for submission; engine unchanged.

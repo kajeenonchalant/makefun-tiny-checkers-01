@@ -18,3 +18,6 @@ is a fixed node count per move, never a clock, so replays match.
 
 Based on the MIT starter driver shipped with the competition kit
 (see LICENSE).
+
+Current version: v5 (20k node budget per move, 75M cumulative cap),
+re-authored via file writes for submission; engine unchanged.
